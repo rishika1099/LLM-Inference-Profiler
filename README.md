@@ -1,3 +1,5 @@
+> **Archived.** This project is now part of [LLM-Routing-Guards-And-Calibration-Pipeline](https://github.com/rishika1099/LLM-Routing-Guards-And-Calibration-Pipeline), where it is developed further. Its code, results and history are in [`sources/LLM-Inference-Profiler`](https://github.com/rishika1099/LLM-Routing-Guards-And-Calibration-Pipeline/tree/main/sources/LLM-Inference-Profiler).
+
 # LLM Inference Profiler
 
 > **These results are REAL.** Measured 2026-08-16 15:45 on **Apple M4, 16 GB unified memory (MLX / Metal)**
